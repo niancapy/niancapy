@@ -1,26 +1,44 @@
-<!-- Edit assets/layout.json; run python3 scripts/render_layout.py. GitHub Actions updates only the activity SVG. -->
+<!-- Edit the Markdown below directly. GitHub Actions only updates assets/github-activity.svg. -->
 <p>
-  <img src="assets/terminal.png" width="794" alt="Nian · 一只卡皮巴拉，写代码，也折腾 AI。">
+  <img src="assets/terminal.png" width="794" alt="$ whoami — Nian。一只卡皮巴拉，写代码，也折腾 AI。">
 </p>
 
-<p>
-  <img src="assets/projects-label.svg" width="794" alt="$ ls projects/"><br>
-  <a href="https://github.com/niancapy/codex-build"><img src="assets/project-1.svg" width="794" alt="codex-build · 把 Antigravity 的实现与审查任务交给本地 Codex CLI · PYTHON"></a><br>
-  <a href="https://github.com/niancapy/nvim"><img src="assets/project-2.svg" width="794" alt="nvim · 我的 Neovim 配置 · LUA"></a>
-</p>
+### `$ ls projects/`
 
-<p>
-  <img src="assets/workflow-panel.svg" width="794" alt="开发流程：render: Vue 3 / TypeScript / Vite；serve: Python / FastAPI；persist: MySQL / SQLite；ship: Docker / GitHub Actions。做本地开发工具，把编程工具串起来，自动化实现、审查和交付。">
-</p>
+| | 项目 | 做什么 |
+| :-- | :-- | :-- |
+| `01` | [**codex-build ↗**](https://github.com/niancapy/codex-build) | 把 Antigravity 的实现与审查任务交给本地 Codex CLI。 |
+| `02` | [**nvim ↗**](https://github.com/niancapy/nvim) | 我的 Neovim 配置。 |
 
-<p>
-  <img src="assets/toolbox.svg" width="794" alt="完整技术栈和开发环境：languages: TypeScript · JavaScript · Python · Java · C# · C · C++ · Lua；web: Vue 3 · Vite · HTML · CSS；api &amp; data: FastAPI · MySQL · SQLite；delivery: Docker · Git · GitHub Actions；systems: Linux · Windows；editors: Neovim · VS Code；dev tools: Orca · Antigravity · Codex CLI">
-</p>
+> 做本地开发工具，把编程工具串起来，自动化实现、审查和交付。
 
-<p>
-  <a href="https://github.com/niancapy#js-contribution-activity"><img src="assets/github-activity.svg" width="794" alt="GitHub 公开统计与近 16 周贡献图"></a>
-</p>
+### `$ cat workflow.log`
 
-<p>
-  <a href="https://blog.nuonian.top/"><img src="assets/blog-link.svg" width="794" alt="念念的博客 ↗"></a>
-</p>
+| 步骤 | 技术 |
+| :-- | :-- |
+| `01 render` | Vue 3 · TypeScript · Vite |
+| `02 serve` | Python · FastAPI |
+| `03 persist` | MySQL · SQLite |
+| `04 ship` | Docker · GitHub Actions |
+
+### `$ ls ~/toolbox`
+
+| | |
+| :-- | :-- |
+| `languages` | TypeScript · JavaScript · Python · Java · C# · C · C++ · Lua |
+| `web` | Vue 3 · Vite · HTML · CSS |
+| `api & data` | FastAPI · MySQL · SQLite |
+| `delivery` | Docker · Git · GitHub Actions |
+| `systems` | Linux · Windows |
+| `editors` | Neovim · VS Code |
+| `dev tools` | Orca · Antigravity · Codex CLI |
+
+### `$ ./github-stats.sh`
+
+[查看 GitHub 贡献记录 ↗](https://github.com/niancapy#js-contribution-activity)
+
+<img src="assets/github-activity.svg" width="794" alt="GitHub 公开统计与近 16 周贡献图">
+
+### `$ ls links/`
+
+[**念念的博客 ↗**](https://blog.nuonian.top/)
