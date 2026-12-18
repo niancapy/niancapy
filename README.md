@@ -1,6 +1,6 @@
 <!-- Edit the Markdown below directly. GitHub Actions only updates assets/github-activity.svg. -->
 <p>
-  <img src="assets/terminal.png" width="794" alt="$ whoami — Nian。一只卡皮巴拉，写代码，也折腾 AI。">
+  <img src="assets/terminal.svg" width="794" alt="$ whoami — Nian。一只卡皮巴拉，写代码，也折腾 AI。">
 </p>
 
 ### `$ ls projects/`
