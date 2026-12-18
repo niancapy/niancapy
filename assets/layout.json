@@ -1,0 +1,23 @@
+{
+  "projects": [
+    ["codex-build", "https://github.com/niancapy/codex-build", "把 Antigravity 的实现与审查任务交给本地 Codex CLI", "PYTHON"],
+    ["nvim", "https://github.com/niancapy/nvim", "我的 Neovim 配置", "LUA"]
+  ],
+  "interests": "做本地开发工具，把编程工具串起来，自动化实现、审查和交付。",
+  "workflow": [
+    ["render", "Vue 3 / TypeScript / Vite"],
+    ["serve", "Python / FastAPI"],
+    ["persist", "MySQL / SQLite"],
+    ["ship", "Docker / GitHub Actions"]
+  ],
+  "toolbox": [
+    ["languages", "TypeScript · JavaScript · Python · Java · C# · C · C++ · Lua"],
+    ["web", "Vue 3 · Vite · HTML · CSS"],
+    ["api & data", "FastAPI · MySQL · SQLite"],
+    ["delivery", "Docker · Git · GitHub Actions"],
+    ["systems", "Linux · Windows"],
+    ["editors", "Neovim · VS Code"],
+    ["dev tools", "Orca · Antigravity · Codex CLI"]
+  ],
+  "blog": ["念念的博客", "https://blog.nuonian.top/"]
+}

@@ -70,24 +70,24 @@ def render(profile, stars, levels, today):
     def text(x, y, value, color='#e7efe8', size=15, align='start'):
         shape('text',x=x,y=y,fill=color,font_size=size,font_family='ui-monospace, Consolas, monospace',text_anchor=align).text = str(value)
 
-    shape('rect',x=1,y=1,width=792,height=203,rx=12,fill='#17231d',stroke='#3b4a41')
-    shape('line',x1=253,y1=20,x2=253,y2=184,stroke='#36483e')
-    text(20,35,'$ github-stats', '#a3ccb0')
+    shape('rect',x=1,y=1,width=250,height=203,rx=10,fill='#eff4ef',stroke='#d1ddd2')
+    shape('rect',x=265,y=1,width=528,height=203,rx=10,fill='#17231d',stroke='#3b4a41')
+    text(20,35,'$ github-stats', '#315f48')
     for i,(name,value) in enumerate([('public_repos',profile['public_repos']),('followers',profile['followers']),('starred_repos',stars)]):
-        text(20,70+30*i,name,'#becac1',14)
-        text(225,70+30*i,value,size=16,align='end')
-    text(20,170,'PUBLIC DATA', '#a3ccb0',11)
-    text(275,35,'$ contributions --weeks 16', '#a3ccb0')
+        text(20,70+30*i,name,'#506258',14)
+        text(225,70+30*i,value,'#222b25',16,align='end')
+    text(20,170,'PUBLIC DATA', '#315f48',11)
+    text(286,35,'$ contributions --weeks 16', '#a3ccb0')
     for col in range(16):
         for row in range(7):
             day=start+timedelta(days=col*7+row)
             if day<=end and day in levels:
-                shape('rect',x=275+col*18,y=54+row*15,width=13,height=11,rx=2,fill=PALETTE[levels[day]])
+                shape('rect',x=286+col*18,y=54+row*15,width=13,height=11,rx=2,fill=PALETTE[levels[day]])
     text(593,78,'RECENT ACTIVITY', '#d6dfd7',13)
     text(593,103,f'{start:%m/%d} - {end:%m/%d}', '#efd299',13)
     for i,color in enumerate(PALETTE):
         shape('rect',x=593+i*23,y=123,width=17,height=17,rx=3,fill=color)
-    text(275,181,end.isoformat(),'#a3ccb0',11)
+    text(286,181,end.isoformat(),'#a3ccb0',11)
     return tostring(svg,encoding='utf-8',xml_declaration=True)
 
 
