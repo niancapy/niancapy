@@ -1,5 +1,4 @@
-"""Render the visual README strips. Edit assets/layout.json, then run this file."""
-from html import escape
+"""Render optional visual assets without replacing the editable profile README."""
 import json
 from pathlib import Path
 from xml.etree.ElementTree import Element, SubElement, tostring
@@ -94,23 +93,3 @@ s.text(174,36,label,fill=INK,size=17,bold=True,mono=False)
 s.text(365,36,uri.removeprefix("https://").rstrip("/"),fill=MUTED,size=13)
 s.text(775,36,"↗",fill=GREEN,size=16,anchor="end")
 s.save("blog-link.svg")
-
-def img(name,alt):
-    return f'<img src="assets/{name}" width="794" alt="{escape(alt)}">'
-def link(url,body):
-    return f'<a href="{escape(url)}">{body}</a>'
-workflow_alt="开发流程："+"；".join(f"{k}: {v}" for k,v in D["workflow"])+"。"+D["interests"]
-project_lines=[img("projects-label.svg","$ ls projects/")]
-for i,(name,url,desc,lang) in enumerate(D["projects"],1):
-    project_lines.append(link(url,img(f"project-{i}.svg",f"{name} · {desc} · {lang}")))
-sections=[
-    img("terminal.png","Nian · 一只卡皮巴拉，写代码，也折腾 AI。"),
-    "<br>\n  ".join(project_lines),
-    img("workflow-panel.svg",workflow_alt),
-    img("toolbox.svg",tool_alt),
-    link("https://github.com/niancapy#js-contribution-activity",img("github-activity.svg","GitHub 公开统计与近 16 周贡献图")),
-    link(uri,img("blog-link.svg",label+" ↗"))
-]
-readme="<!-- Edit assets/layout.json; run python3 scripts/render_layout.py. GitHub Actions updates only the activity SVG. -->\n"
-readme+="\n\n".join(f"<p>\n  {section}\n</p>" for section in sections)+"\n"
-(ROOT/"README.md").write_text(readme)
