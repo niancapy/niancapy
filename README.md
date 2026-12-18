@@ -1,5 +1,5 @@
 <!-- Public profile README for @niancapy. README content is independent of the stats refresh. -->
-<p align="center">
+<p>
   <img src="assets/terminal.png" width="794" alt="Nian · 一只卡皮巴拉，写代码，也折腾 AI。">
 </p>
 
