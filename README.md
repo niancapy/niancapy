@@ -9,6 +9,7 @@
 | :-- | :-- | :-- |
 | `01` | [**codex-build ↗**](https://github.com/niancapy/codex-build) | 把 Antigravity 的实现与审查任务交给本地 Codex CLI。 |
 | `02` | [**nvim ↗**](https://github.com/niancapy/nvim) | 我的 Neovim 配置。 |
+| `03` | [**Afterglow · 余韵 ↗**](https://github.com/niancapy/afterglow) | Windows + Android 本地优先的书影音与游戏记录工具。 |
 
 > 做本地开发工具，把编程工具串起来，自动化实现、审查和交付。
 
