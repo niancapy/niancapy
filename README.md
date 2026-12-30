@@ -10,7 +10,7 @@
 | `01` | [**Hitch ↗**](https://github.com/niancapy/Hitch) | 用主 Agent 与 Playbook 编排编码和评审的多 Agent 协作工作台。 |
 | `02` | [**Afterglow · 余韵 ↗**](https://github.com/niancapy/afterglow) | Windows + Android 本地优先的书影音与游戏记录工具。 |
 | `03` | [**Cadence ↗**](https://github.com/niancapy/Cadence) | 本地优先的跨端播放器，支持本地独看、私密双人与好友多人同步共看。 |
-| `04` | [**ai-project-bootstrap-kit ↗**](https://github.com/niancapy/ai-project-bootstrap-kit) | 通用轻量的 AI 迭代开发项目脚手架，含 AGENTS.md、活跃错题本、审阅口径与路径规则路由。 |
+| `04` | [**Keel ↗**](https://github.com/niancapy/keel) | 通用轻量的 AI 迭代项目约束脚手架，含约束金字塔、活跃错题漏斗、反 Slop 审阅与零依赖规则路由。 |
 | `05` | [**codex-build ↗**](https://github.com/niancapy/codex-build) | 把 Antigravity 的实现与审查任务交给本地 Codex CLI。 |
 | `06` | [**nvim ↗**](https://github.com/niancapy/nvim) | 我的 Neovim 配置。 |
 
